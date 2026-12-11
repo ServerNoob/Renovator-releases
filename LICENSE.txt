@@ -1,0 +1,26 @@
+Renovator License
+
+Copyright (c) 2026 ServerNoob. All rights reserved.
+
+Renovator is free. You may download it from the official releases page
+(https://github.com/ServerNoob/Renovator-releases/releases), install it on any number
+of computers you use, and use it for any purpose, including commercial work.
+
+You may not:
+- sell Renovator, or charge for access to it;
+- share modified copies of Renovator, or publish Renovator under another name;
+- reverse engineer, decompile or disassemble Renovator, except where the law allows it
+  regardless of this limit;
+- host Renovator for download somewhere else. Share a link to the releases page instead,
+  so people get the official version and its updates.
+
+Renovator removes programs and files from your computer. It backs up what it removes so
+you can restore it for 30 days, but you are responsible for reviewing what you choose to
+remove.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
