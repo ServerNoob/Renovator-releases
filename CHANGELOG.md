@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.1
+
+Renovator no longer needs .NET, and cleanup and undo are more reliable.
+
+**Nothing else to install**
+- Renovator now runs on its own. You don't need the .NET Desktop Runtime anymore
+- Backups made with version 1.0 can still be restored from History
+
+**Safer cleanup and undo**
+- Files that are in use are now backed up before they're set to be deleted at the next restart, so undo brings them back too
+- Undoing before that restart also calls off the pending deletions
+- If you untick something inside a folder or registry key, that folder or key is kept as well
+- Folder links are never followed when moving files
+- Registry values of unusual types are restored exactly as they were
+- If a registry key can only be partly deleted, it is put back instead of being left half gone
+- Restoring into a folder that exists again adds the missing files and never overwrites anything
+
+**Fixes**
+- Every service is listed when several share one program
+- The optional System Restore point is now completed correctly
+- Sizes no longer count files twice when a folder and its subfolder are both listed
+- Backups can be restored from History without closing the "Done" screen first
+- Buttons and lists work with the keyboard and with screen readers
+
+**New**
+- Click the version number to open About, which checks for updates
+- Clear button in the search box, and arrow keys to move through the app list
+
 ## 1.0
 
 The first version of Renovator: uninstall apps and clean up everything they leave behind, with an undo for all of it.
