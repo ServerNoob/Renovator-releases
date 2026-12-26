@@ -18,6 +18,9 @@ Renovator removes programs and files from your computer. It backs up what it rem
 you can restore it for 30 days, but you are responsible for reviewing what you choose to
 remove.
 
+Renovator is built with open-source libraries, which are covered by their own licenses,
+not by this one. See THIRD-PARTY-NOTICES.txt.
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
 INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
 PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
